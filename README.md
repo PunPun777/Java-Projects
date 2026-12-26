@@ -8,7 +8,7 @@ This repository serves as a hands-on learning space where I build small projects
 
 | # | Project | Description | Concepts Used |
 |---|---|---|---|
-| 01 | [To-Do Application](./ToDo/) | A console-based task management application to add, delete, and display tasks with deadlines. | ArrayList, Date, SimpleDateFormat, Methods, Exception Handling |
+| 01 | To-Do Application | A console-based task management application to add, delete, and display tasks with deadlines. | ArrayList, Date, SimpleDateFormat, Methods, Exception Handling |
 
 ## 🛠️ Tech Stack
 
