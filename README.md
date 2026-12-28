@@ -1,44 +1,84 @@
 # ☕ Java Projects
 
-A collection of Java practice projects developed to strengthen my understanding of Java programming, Object-Oriented Programming (OOP), data structures, problem-solving, and application development.
+A collection of hands-on Java projects built to strengthen my understanding of Java programming, core concepts, data structures, and problem-solving.
 
-This repository serves as a hands-on learning space where I build small projects, explore Java concepts, and gradually improve my programming skills.
+This repository contains small, practical applications developed as part of my journey to improve my Java programming skills through implementation and experimentation.
 
 ## 📂 Projects
 
-| # | Project | Description | Concepts Used |
+| # | Project | Description | Key Concepts |
 |---|---|---|---|
-| 01 | To-Do Application | A console-based task management application to add, delete, and display tasks with deadlines. | ArrayList, Date, SimpleDateFormat, Methods, Exception Handling |
+| 01 | [To-Do List](./Todo-List/) | A console-based task management application to add, delete, and display tasks with deadlines. | ArrayList, Date Handling, Exception Handling, Methods |
+| 02 | [Quiz Game](./Quiz-Game/) | A console-based Java quiz featuring multiple-choice questions, randomized question order, a countdown timer, and score tracking. | ArrayList, Arrays, Collections, Methods, Loops, Exception Handling |
 
 ## 🛠️ Tech Stack
 
-- **Language:** Java
+- **Programming Language:** Java
 - **IDE:** IntelliJ IDEA
+- **Build Tool:** Maven (Quiz-Game project)
 - **Version Control:** Git & GitHub
 
-## 🎯 Objectives
+## 🎯 Repository Objectives
 
-- Strengthen core Java programming concepts.
-- Practice Object-Oriented Programming.
-- Improve logical thinking and problem-solving skills.
-- Gain hands-on experience by building practical applications.
-- Maintain a consistent record of Java learning and progress.
+- Strengthen core Java programming fundamentals.
+- Understand and implement Object-Oriented Programming concepts.
+- Practice Java Collections and data structures.
+- Improve logical thinking and problem-solving abilities.
+- Build practical applications through hands-on coding.
+- Maintain a record of learning and project development.
+
+## 📁 Repository Structure
+
+```text
+Java-Projects/
+│
+├── Todo-List/
+│   ├── src/
+│   │   └── main/java/org/example/
+│   │       └── Main.java
+│   └── README.md
+│
+├── Quiz-Game/
+│   ├── src/
+│   │   └── main/java/org/example/
+│   │       └── Main.java
+│   ├── pom.xml
+│   └── README.md
+│
+├── .gitignore
+└── README.md
+```
 
 ## 🚀 Getting Started
 
-1. Clone the repository:
+### Prerequisites
 
-   ```bash
-   git clone https://github.com/PunPun777/Java-Projects.git
-   ```
+- Java JDK installed.
+- IntelliJ IDEA or any Java-compatible IDE.
+- Git installed.
 
-2. Open the project folder in your preferred Java IDE.
-3. Navigate to the individual project directory.
-4. Run the application.
+### Clone the Repository
 
-## 📈 Progress
+```bash
+git clone https://github.com/PunPun777/Java-Projects.git
+```
 
-This repository is continuously updated as I learn new Java concepts and build more projects.
+Navigate into the repository:
+
+```bash
+cd Java-Projects
+```
+
+Open the individual project folder in your preferred Java IDE and follow its README for execution instructions.
+
+## 📈 Project Progress
+
+| Project | Status |
+|---|---|
+| To-Do List | Completed |
+| Quiz Game | Completed |
+
+More Java projects will be added as I continue learning and exploring new concepts.
 
 ---
 
