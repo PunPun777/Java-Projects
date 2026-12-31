@@ -1,61 +1,68 @@
-# ☕ Java Projects
+# Java Projects
 
-A collection of hands-on Java projects built to strengthen my understanding of Java programming, core concepts, data structures, and problem-solving.
+A collection of Java projects developed to strengthen my programming fundamentals, problem-solving skills, and understanding of Java concepts through practical implementation.
 
-This repository contains small, practical applications developed as part of my journey to improve my Java programming skills through implementation and experimentation.
+This repository contains beginner-friendly, console-based Java applications, with each project focusing on different programming concepts and functionalities.
 
-## 📂 Projects
+## Projects
 
-| # | Project | Description | Key Concepts |
+| No. | Project | Description | Concepts Practised |
 |---|---|---|---|
-| 01 | [To-Do List](./Todo-List/) | A console-based task management application to add, delete, and display tasks with deadlines. | ArrayList, Date Handling, Exception Handling, Methods |
-| 02 | [Quiz Game](./Quiz-Game/) | A console-based Java quiz featuring multiple-choice questions, randomized question order, a countdown timer, and score tracking. | ArrayList, Arrays, Collections, Methods, Loops, Exception Handling |
+| 01 | [Todo-List](./Todo-List/) | Manage tasks with deadlines | ArrayList, Date Handling, Methods, Exception Handling |
+| 02 | [Quiz-Game](./Quiz-Game/) | Interactive Java quiz with randomized questions and scoring | ArrayList, Collections, Methods, Exception Handling |
+| 03 | [Contact-Manager](./Contact-Manager/) | Manage contacts with add, view, search, update and delete operations | ArrayList, String Methods, Regex, Input Validation |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Programming Language:** Java
+- **Language:** Java
 - **IDE:** IntelliJ IDEA
-- **Build Tool:** Maven (Quiz-Game project)
-- **Version Control:** Git & GitHub
+- **Version Control:** Git and GitHub
+- **Core Concepts:** OOP fundamentals, Collections, Control Flow, Methods, Exception Handling
 
-## 🎯 Repository Objectives
-
-- Strengthen core Java programming fundamentals.
-- Understand and implement Object-Oriented Programming concepts.
-- Practice Java Collections and data structures.
-- Improve logical thinking and problem-solving abilities.
-- Build practical applications through hands-on coding.
-- Maintain a record of learning and project development.
-
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 Java-Projects/
 │
 ├── Todo-List/
 │   ├── src/
-│   │   └── main/java/org/example/
-│   │       └── Main.java
+│   │   └── main/
+│   │       └── java/
+│   │           └── org/
+│   │               └── example/
+│   │                   └── Main.java
 │   └── README.md
 │
 ├── Quiz-Game/
 │   ├── src/
-│   │   └── main/java/org/example/
-│   │       └── Main.java
+│   │   └── main/
+│   │       └── java/
+│   │           └── org/
+│   │               └── example/
+│   │                   └── Main.java
 │   ├── pom.xml
+│   └── README.md
+│
+├── Contact-Manager/
+│   ├── src/
+│   │   └── main/
+│   │       └── java/
+│   │           └── org/
+│   │               └── example/
+│   │                   └── Main.java
 │   └── README.md
 │
 ├── .gitignore
 └── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- Java JDK installed.
-- IntelliJ IDEA or any Java-compatible IDE.
-- Git installed.
+- Java Development Kit (JDK)
+- IntelliJ IDEA or any Java-compatible IDE
+- Git
 
 ### Clone the Repository
 
@@ -63,23 +70,39 @@ Java-Projects/
 git clone https://github.com/PunPun777/Java-Projects.git
 ```
 
-Navigate into the repository:
+### Run a Project
 
-```bash
-cd Java-Projects
-```
+1. Open the cloned repository in IntelliJ IDEA.
+2. Navigate to the project you want to run.
+3. Open its `Main.java` file.
+4. Run the program.
 
-Open the individual project folder in your preferred Java IDE and follow its README for execution instructions.
+Refer to the individual project README files for detailed instructions and features.
 
-## 📈 Project Progress
+## Learning Objectives
 
-| Project | Status |
-|---|---|
-| To-Do List | Completed |
-| Quiz Game | Completed |
+Through these projects, I aim to:
 
-More Java projects will be added as I continue learning and exploring new concepts.
+- Strengthen Java programming fundamentals.
+- Understand and implement Java Collections.
+- Improve problem-solving and logical thinking.
+- Practise modular programming using methods.
+- Learn input validation and exception handling.
+- Gain practical experience with Git and GitHub.
+- Gradually transition towards object-oriented application development.
+
+## Future Plans
+
+- Build more Java-based applications.
+- Practise object-oriented programming through existing projects.
+- Explore file handling and database integration.
+- Improve code structure, reusability, and maintainability.
+- Develop projects involving advanced Java concepts.
 
 ---
 
-*Learning Java, one project at a time.* ☕
+**Repository Status:** Actively maintained and updated as new projects are developed.
+
+**Language:** Java
+
+**Author:** Punarvi M U
